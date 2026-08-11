@@ -1,0 +1,17 @@
+# Build artifacts
+forge.exe
+forge
+/bin/
+/dist/
+
+# Runtime state (also self-ignored via its own .forge/.gitignore,
+# kept here too in case forge is ever run from inside this repo)
+.forge/
+
+# Go
+*.test
+*.out
+
+# OS cruft
+.DS_Store
+Thumbs.db
